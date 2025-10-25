@@ -1,0 +1,6 @@
+@DesafioTecnicoUnecont.Service_HostAddress = http://localhost:5052
+
+GET {{DesafioTecnicoUnecont.Service_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

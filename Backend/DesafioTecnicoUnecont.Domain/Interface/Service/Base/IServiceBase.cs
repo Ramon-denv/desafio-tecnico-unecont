@@ -1,0 +1,19 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace DesafioTecnicoUnecont.Domain.Interface.Service.Base
+{
+    public interface IServiceBase<T> where T : class
+    {
+        public Task<T> GetByIdAsync(int id);
+        public Task<T> GetByIdReadOnlyAsync(int id);
+        public Task<IEnumerable<T>> GetAllAsync();
+        public Task<T> AddAsync(T entity);
+        public Task<T> UpdateAsync(T entity);
+        public Task DeleteAsync(int id);
+        public Task DeleteAsync(T id);
+    }
+}
